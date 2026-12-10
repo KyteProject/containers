@@ -1,5 +1,5 @@
 ---
 # renovate: datasource=docker depName=ghcr.io/actions/actions-runner
-version: 2.338.2
+version: 2.339.0
 name: actions-runner
 test: false
